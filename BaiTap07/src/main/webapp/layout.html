@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout">
+<head>
+    <meta charset="UTF-8">
+    <title layout:title-pattern="$CONTENT_TITLE - CategoryApp">CategoryApp</title>
+    <link rel="stylesheet" th:href="@{/css/bootstrap.css}">
+</head>
+<body>
+<header>
+    <img src="/images/me.jpg" alt="My Photo" width="80">
+    <h2>Category Management</h2>
+</header>
+
+<div layout:fragment="content">
+    <!-- Nội dung sẽ được render -->
+</div>
+
+<footer>
+    <p>Thực hiện bởi: Nguyễn Trọng Phú - MSSV: 22110396</p>
+</footer>
+</body>
+</html>
